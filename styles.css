@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.bg-container {
+  background-image: url('https://www.visittnt.com/blog/wp-content/uploads/2016/02/ooty-south-india.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.tourism-card {
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px 15px 0 0;
+  max-width: 500px;
+  width: 90%;
+  margin-bottom: 20px;
+}
+
+.main-heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.paragraph {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.button {
+  background-color: #5DE2E7;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 15px;
+  border: none;
+  font-weight: bold;
+}
+
+.background {
+  background-image: url('https://w0.peakpx.com/wallpaper/1007/241/HD-wallpaper-hill-station-forest-green-mountain-nature-path-view-winter.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  color: white;
+}
+
+.favplaces-heading {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.detaiedview-container {
+  background-image: url('https://wallpapercave.com/wp/wp2337123.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  color: black;
+}
+
+.detailedview-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.bg-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.munnar-heading {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: black;
+}
+
+.munnar-description {
+  font-size: 1rem;
+  color: black;
+}

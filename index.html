@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Responsive Tourism Website</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+</head>
+
+<body>
+  <!-- Home Section -->
+  <div id="sectionHome">
+    <div class="bg-container d-flex flex-column justify-content-end">
+      <div class="tourism-card mx-auto text-center">
+        <h1 class="main-heading">Tourism</h1>
+        <p class="paragraph">Plan your trip, wherever you want to go and collect a full bag of memories..</p>
+        <button class="button" onclick="display('sectionFavouriteplaces')">Get Started</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Favourite Places Section -->
+  <div id="sectionFavouriteplaces" class="d-none">
+    <div class="background py-4">
+      <div class="container">
+        <h1 class="favplaces-heading">Hill Stations</h1>
+
+        <!-- Munnar -->
+        <div class="bg-white p-3 rounded my-3 shadow" onclick="display('sectionMunnar')">
+          <div class="row align-items-center">
+            <div class="col-md-8">
+              <h2 class="munnar-heading">Munnar</h2>
+              <p class="munnar-description">
+                Munnar, with sprawling tea plantations, charming towns, winding lanes and exotic flora, is a popular resort town in Kerala.
+              </p>
+            </div>
+            <div class="col-md-4 text-center">
+              <img src="https://www.ekeralatourism.net/wp-content/uploads/2019/04/munnar-to-alleppey.jpg"
+                class="img-fluid rounded" alt="Munnar" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Ooty -->
+        <div class="bg-white p-3 rounded my-3 shadow" onclick="display('sectionOoty')">
+          <div class="row align-items-center">
+            <div class="col-md-8">
+              <h2 class="munnar-heading">Ooty</h2>
+              <p class="munnar-description">/
+                The popular hill station Ooty is a shorter derivation from its original name Udhagamandalam.
+              </p>
+            </div>
+            <div class="col-md-4 text-center">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Pykara_Falls_%2816473434961%29.jpg/1024px-Pykara_Falls_%2816473434961%29.jpg"
+                class="img-fluid rounded" alt="Ooty" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Kodaikanal -->
+        <div class="bg-white p-3 rounded my-3 shadow" onclick="display('sectionkodai')">
+          <div class="row align-items-center">
+            <div class="col-md-8">
+              <h2 class="munnar-heading">Kodaikanal</h2>
+              <p class="munnar-description">
+                Kodaikanal is a beautiful hill station located on top of the Palani Hills at an altitude of 2100 meters.
+              </p>
+            </div>
+            <div class="col-md-4 text-center">
+              <img src="https://static.toiimg.com/photo/msid-91933435,width-96,height-65.cms" class="img-fluid rounded"
+                alt="Kodaikanal" />
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <button class="btn btn-dark" onclick="display('sectionHome')">Back</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Detailed Views -->
+  <div id="sectionMunnar" class="d-none">
+    <div class="detaiedview-container py-4">
+      <div class="container">
+        <h1 class="detailedview-heading">Munnar</h1>
+        <div class="bg-card">
+          <img
+            src="https://www.ekeralatourism.net/wp-content/uploads/2019/01/best-time-munnar.jpg"
+            class="img-fluid rounded mb-3" />
+          <p>
+            Munnar is a town and hill station located in the Idukki district of Kerala, India. It is also known as the "Kashmir of South India".
+          </p>
+          <h4>Nearby Visiting places:</h4>
+          <ul>
+            <li>Chinnakanal Waterfalls</li>
+            <li>Idukki Dam</li>
+            <li>Chinnar Wildlife Sanctuary</li>
+          </ul>
+        </div>
+        <div class="text-center">
+          <button class="btn btn-dark" onclick="display('sectionFavouriteplaces')">Back</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="sectionOoty" class="d-none">
+    <div class="detaiedview-container py-4">
+      <div class="container">
+        <h1 class="detailedview-heading">Ooty</h1>
+        <div class="bg-card">
+          <img
+            src="https://www.clubmahindra.com/blog/media/section_images/ultimate-o-8ac88a2da056a3d.jpg"
+            class="img-fluid rounded mb-3" />
+          <p>
+            Ooty, officially Udhagamandalam, is a popular hill station located in the Nilgiris district of Tamil Nadu.
+          </p>
+          <h4>Nearby Visiting places:</h4>
+          <ul>
+            <li>Catherine Falls</li>
+            <li>Dodabetta Hill</li>
+            <li>Government Rose Garden</li>
+          </ul>
+        </div>
+        <div class="text-center">
+          <button class="btn btn-dark" onclick="display('sectionFavouriteplaces')">Back</button>
+        </div>
+      </div>
+    </div>
+  </div>
+c:\Users\manid\OneDrive\Documents\TOURIST_WEBPAGE_PROJECT 181.pdf
+  <div id="sectionkodai" class="d-none">
+    <div class="detaiedview-container py-4">
+      <div class="container">
+        <h1 class="detailedview-heading">Kodaikanal</h1>
+        <div class="bg-card">
+          <img
+            src="https://i0.wp.com/exploremyways.com/wp-content/uploads/2017/08/kodaikanal.jpg?fit=800%2C400"
+            class="img-fluid rounded mb-3" />
+          <p>
+            Kodaikanal is a town and hill station in Dindigul district in the state of Tamil Nadu, India.
+          </p>
+          <h4>Nearby Visiting places:</h4>
+          <ul>
+            <li>Guna Caves</li>
+            <li>Berijam Lake</li>
+            <li>Silver Cascade Falls</li>
+          </ul>
+        </div>
+        <div class="text-center">
+          <button class="btn btn-dark" onclick="display('sectionFavouriteplaces')">Back</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS Scripts -->
+  <script>
+    function display(sectionId) {
+      const sections = [
+        'sectionHome',
+        'sectionFavouriteplaces',
+        'sectionMunnar',
+        'sectionOoty',
+        'sectionkodai'
+      ];
+      sections.forEach(id => document.getElementById(id).classList.add('d-none'));
+      document.getElementById(sectionId).classList.remove('d-none');
+    }
+  </script>
+</body>
+
+</html>
